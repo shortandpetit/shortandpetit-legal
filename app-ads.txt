@@ -1,6 +1,7 @@
 # Authorised sellers of ad space in Short & Petit's apps (IAB app-ads.txt).
 # Bevoland: Unity LevelPlay, the list given by the Unity Monetization dashboard.
 OWNERDOMAIN=shortandpetit.com
+ironsrc.com, 702729, DIRECT
 bold-win.com, 1189, RESELLER, 71746737d0bab951
 bold-win.com, 1013, RESELLER, 71746737d0bab951
 netmarvel.com, 1011828, RESELLER, ca3509163a633862
